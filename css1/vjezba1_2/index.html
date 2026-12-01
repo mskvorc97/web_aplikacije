@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>Moja prva stranica – Header</title>
+    <style>
+        * {
+			margin: 0;
+			padding: 0;
+		}
+		
+		body {
+			font-family: Cursive, Arial;
+			background-color: #ebebeb;
+		}
+		
+		header {
+			background-color: #ffcc80;
+			border: 1px solid #red;
+			margin: 25px;
+			padding: 10px;
+		}
+		
+		.banner img {
+			width: 100%;
+			display: block;
+			border-bottom: 2px solid #704010;
+		}
+		
+		nav {
+			background-color: #835930;
+			padding: 10px;
+			margin-top: 15px;
+		}
+		
+		ul {
+			list-style-type: square;
+			margin: 0;
+			padding: 0;
+			text-align: center;
+		}
+		
+		li {
+			display: inline-block;
+			margin-right: 18px;
+		}
+		
+		a {
+			text-decoration: none;
+			color: #e6b800;
+			border: 2px solid #e6b800;
+			padding: 6px 15px;
+			font-size: 14px;
+		}
+		
+		h1 {
+			text-align: center;
+			color: #3399ff;
+			margin-top: 15px;
+			margin-bottom: 15px;
+			font-size: 30px;
+		}
+		
+		h2 {
+			margin-top: 12px;
+			margin-bottom: 5px;
+			color: #404040;
+			font-size: 22px;
+		}
+		
+		
+		main {
+			background-color: #ffffb2;
+			border: 3px solid #707043;
+			margin 0 20px 20px 20px;
+			padding: 15px;
+		}
+		
+		main p {
+			line-height: 1.5;
+			margin-bottom: 15px;
+			font-size: 15px;
+		}
+		
+		.uvod {
+			font-weight: bold;
+			margin-bottom: 10px;
+		}
+		
+		#osnovan {
+			background-color: #e6cc7f;
+			border: 1px solid #4c3900;
+			padding: 10px;
+			margin-bottom: 15px;
+		}
+		
+		.vazno {
+			color: #009933;
+			font-weight: bold;
+		}
+		
+		.lego-link {
+			display: inline-block;
+			margin-top: 12px;
+			margin-bottom: 8px;
+			text-decoration: none;
+			padding: 8px 12px;
+			color: #33adff;
+			background: #ead595;
+		}
+		
+		.lego-slika {
+			display: block;
+			width: 350px;
+			border: 1px solid #4c3900;
+			margin-top: 8px;
+			margin-bottom: 12px;
+		}
+		
+		.lista-tema {
+			margin-left: 25px;
+			margin-bottom: 12px;
+			margin-top: 15px;
+			list-style-type: square;
+		}
+		
+		.napomena {
+			color: #e60000;
+			font-size: 14px;
+			margin-top: 12px;
+		}
+		
+		footer {
+			text-align: center;
+			font-size: 12px;
+			color: #8080ff;
+			margin-bottom: 15px;
+		}
+		
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="banner">
+            <img src="../lego_banner.jpg" alt="Lego">
+        </div>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#">Početna</a></li>
+                <li><a href="#">O nama</a></li>
+                <li><a href="#">Usluge</a></li>
+                <li><a href="#">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>LEGO klub Zagreb</h1>
+
+		<h2>Dobrodošli u naš LEGO svijet</h2>
+
+		<p class="uvod">
+			LEGO klub Zagreb okuplja studente koji vole slagati modele, smišljati priče
+			i učiti kroz igru. Cilj kluba je razvijati maštu i logičko razmišljanje.
+		</p>
+
+		<p id="osnovan">
+			Klub je osnovan 2024. godine i od tada redovito organiziramo radionice,
+			natjecanja i izložbe LEGO modela.
+		</p>
+
+		<p>
+			Na radionicama radimo u malim timovima. Svaki tim dobiva zadatak, a
+			zatim zajedno planiraju, slažu modele i predstavljaju svoje rješenje.
+			Na taj način učimo suradnju i komunikaciju.
+		</p>
+
+		<p>
+			Posebno potičemo
+			<span class="vazno">kreativnost</span> i
+			<span class="vazno">rješavanje problema</span>
+			kroz zabavne LEGO izazove.
+		</p>
+
+		<a class="lego-link" href="https://www.lego.com" target="_blank">
+			Posjeti službenu LEGO stranicu
+		</a>
+
+		<img class="lego-slika" src="../lego_set.jpg" alt="LEGO set">
+
+		<h2>Popularne LEGO teme u našem klubu</h2>
+
+		<ul class="lista-tema">
+			<li>LEGO City</li>
+			<li>LEGO Technic</li>
+			<li>LEGO Star Wars</li>
+			<li>LEGO Friends</li>
+		</ul>
+
+		<p class="napomena">
+			Napomena: informacije o rasporedu radionica i prijavi nalaze se na oglasnoj ploči škole.
+		</p>
+    </main>
+
+    <footer>
+        &copy; Matija Škvorc
+    </footer>
+</body>
+</html>
